@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Météo sur Mars</title>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Weather on Mars</h1>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="weather.html" aria-current="page">Météo</a>
+    </nav>
+  </header>
+
+  <main id="weather">
+    <section>
+      <h2>Aujourd'hui</h2>
+
+      <article>
+        <p id="weather-status">Chargement des données météo NASA…</p>
+        <h3>Sol <span id="sol">—</span></h3>
+        <p id="mars-date">—</p>
+        <p id="average-temperature">—</p>
+        <p id="temperature-range">—</p>
+
+        <p>Pression atmosphérique: <span id="pressure">—</span></p>
+        <p>Vent: <span id="wind">—</span></p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Sols précédents</h2>
+
+      <div id="forecast-grid">
+        <p id="forecast-status">Chargement…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Crédits</p>
+  </footer>
+</body>
+</html>
