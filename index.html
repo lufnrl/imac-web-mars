@@ -10,10 +10,18 @@
 <body>
   <header>
     <h1>Weather on Mars</h1>
-    <nav aria-label="Navigation principale">
-      <a href="index.html" aria-current="page">Accueil</a>
-      <a href="weather.html">Météo</a>
-    </nav>
+    <details class="site-navigation">
+      <summary class="menu-toggle" aria-label="Menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+          <path d="M3 6h18M3 12h18M3 18h18"
+            fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" />
+        </svg>
+      </summary>
+      <nav id="main-navigation" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="weather.html">Météo</a>
+      </nav>
+    </details>
   </header>
 
   <main>

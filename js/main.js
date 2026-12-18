@@ -1,3 +1,15 @@
+const siteNavigation = document.querySelector(".site-navigation");
+
+if (siteNavigation) {
+  const desktop = window.matchMedia("(min-width: 1024px)");
+  const syncMenu = () => {
+    siteNavigation.open = desktop.matches;
+  };
+
+  syncMenu();
+  desktop.addEventListener("change", syncMenu);
+}
+
 const weatherSection =
   document.querySelector("#weather") ||
   document.querySelector("#today-weather");
