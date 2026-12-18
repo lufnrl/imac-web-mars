@@ -1,7 +1,7 @@
 const siteNavigation = document.querySelector(".site-navigation");
 
 if (siteNavigation) {
-  const desktop = window.matchMedia("(min-width: 1024px)");
+  const desktop = window.matchMedia("(min-width: 768px)");
   const syncMenu = () => {
     siteNavigation.open = desktop.matches;
   };
