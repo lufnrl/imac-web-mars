@@ -26,13 +26,20 @@
 
   <main>
     <section id="today-weather">
-      <p id="weather-status">Chargement des données météo NASA…</p>
-      <h2>Sol <span id="sol">—</span></h2>
-      <p id="mars-date">—</p>
-      <p id="average-temperature">—</p>
-      <p id="temperature-range">—</p>
-      <p>Pression atmosphérique: <span id="pressure">—</span></p>
-      <p>Vent: <span id="wind">—</span></p>
+      <div class="weather-topline">
+        <div class="sol-info">
+          <h2>Sol <span id="sol">—</span></h2>
+        </div>
+      </div>
+      <div class="temperature-main">
+        <p id="average-temperature">—</p>
+        <p id="temperature-range">—</p>
+      </div>
+      <div class="weather-measurements">
+        <p>Pression atmosphérique <span id="pressure">—</span></p>
+        <p>Vent <span class="wind-values"><span id="wind-direction"></span><span id="wind">—</span></span></p>
+      </div>
+      <a class="weather-archive-link" href="weather.html">Voir les sols précédents <span aria-hidden="true">→</span></a>
     </section>
 
     <section>
