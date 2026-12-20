@@ -1,3 +1,15 @@
+const siteNavigation = document.querySelector(".site-navigation");
+
+if (siteNavigation) {
+  const desktop = window.matchMedia("(min-width: 768px)");
+  const syncMenu = () => {
+    siteNavigation.open = desktop.matches;
+  };
+
+  syncMenu();
+  desktop.addEventListener("change", syncMenu);
+}
+
 const weatherSection =
   document.querySelector("#weather") ||
   document.querySelector("#today-weather");
@@ -15,8 +27,12 @@ if (weatherSection) {
       const sol = data.sol_keys[data.sol_keys.length - 1];
       const weather = data[sol];
 
-      document.querySelector("#weather-status").textContent = "Données mises à jour";
       document.querySelector("#sol").textContent = sol;
+
+      const windDirection = weather.WD?.most_common?.compass_point;
+      if (windDirection) {
+        document.querySelector("#wind-direction").textContent = windDirection;
+      }
 
       if (weather.AT?.av != null) {
         document.querySelector("#average-temperature").textContent =
@@ -25,7 +41,7 @@ if (weatherSection) {
 
       if (weather.AT?.mn != null && weather.AT?.mx != null) {
         document.querySelector("#temperature-range").textContent =
-          `↓ ${weather.AT.mn.toFixed(1)}°C · ↑ ${weather.AT.mx.toFixed(1)}°C`;
+          `↓ ${weather.AT.mn.toFixed(1)}°C\n↑ ${weather.AT.mx.toFixed(1)}°C`;
       }
 
       if (weather.PRE?.av != null) {
@@ -36,14 +52,6 @@ if (weatherSection) {
       if (weather.HWS?.av != null) {
         document.querySelector("#wind").textContent =
           `${weather.HWS.av.toFixed(1)} m/s`;
-      }
-
-      if (weather.First_UTC) {
-        document.querySelector("#mars-date").textContent =
-          new Date(weather.First_UTC).toLocaleDateString("fr-FR", {
-            day: "numeric",
-            month: "long"
-          });
       }
 
       const forecastGrid = document.querySelector("#forecast-grid");
@@ -77,9 +85,6 @@ if (weatherSection) {
           });
       }
     })
-    .catch(error => {
-      const status = document.querySelector("#weather-status");
-      if (status) status.textContent = `Données indisponibles (${error.message})`;
-    });
+    .catch(error => console.error("Impossible de charger la météo Mars:", error));
 }
 
