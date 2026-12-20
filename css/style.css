@@ -51,6 +51,44 @@ h1, h2, h3, nav {
 	content: "";
 }
 
+.intro-section {
+	box-sizing: border-box;
+	min-height: 60vh;
+	padding: 80px 24px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+.intro-section p,
+.intro-section small {
+	max-width: 560px;
+}
+
+main > section:nth-of-type(n + 3) {
+	box-sizing: border-box;
+	width: 80%;
+	max-width: 720px;
+	margin-top: 96px;
+	margin-bottom: 96px;
+	padding: 32px;
+	border-top: 2px solid var(--color-text);
+}
+
+main > section:nth-of-type(n + 3):nth-of-type(odd) {
+	margin-left: auto;
+	border-right: 2px solid var(--color-text);
+	text-align: right;
+}
+
+main > section:nth-of-type(n + 3):nth-of-type(even) {
+	margin-right: auto;
+	border-left: 2px solid var(--color-text);
+	text-align: left;
+}
+
 .weather-topline {
 	grid-column: 1 / -1;
 }
@@ -212,6 +250,14 @@ header nav a[aria-current="page"]::after {
 }
 
 @media (min-width: 768px) {
+	main > section:nth-of-type(n + 3):nth-of-type(odd) {
+		margin-right: 8vw;
+	}
+
+	main > section:nth-of-type(n + 3):nth-of-type(even) {
+		margin-left: 8vw;
+	}
+
 	#today-weather {
 		grid-template-columns: repeat(3, minmax(0, 1fr));
 	}
