@@ -25,22 +25,25 @@
   </header>
 
   <main id="weather">
-    <section>
+    <section class="today">
       <h2>Aujourd'hui</h2>
+      <p id="weather-status">Chargement des données météo NASA…</p>
 
       <article>
-        <p id="weather-status">Chargement des données météo NASA…</p>
         <h3>Sol <span id="sol">—</span></h3>
-        <p id="mars-date">—</p>
-        <p id="average-temperature">—</p>
-        <p id="temperature-range">—</p>
+        <div class="temperature-main">
+          <p id="average-temperature">—</p>
+          <p id="temperature-range">—</p>
+        </div>
 
-        <p>Pression atmosphérique: <span id="pressure">—</span></p>
-        <p>Vent: <span id="wind">—</span></p>
+        <div class="weather-measurements">
+          <p>Pression atmosphérique <span id="pressure">—</span></p>
+          <p>Vent <span id="wind">—</span></p>
+        </div>
       </article>
     </section>
 
-    <section>
+    <section class="previous">
       <h2>Sols précédents</h2>
 
       <div id="forecast-grid">
@@ -49,7 +52,7 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="weather-footer">
     <p>© 2026 | Noor da Silva et Lucy Feneyrol</p>
   </footer>
 </body>

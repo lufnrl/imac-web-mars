@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Météo sur Mars</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>Weather on Mars</h1>
+    <details class="site-navigation">
+      <summary class="menu-toggle" aria-label="Menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+          <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" />
+        </svg>
+      </summary>
+      <nav id="main-navigation" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="weather.html">Météo</a>
+        <a href="image.html" aria-current="page">Images</a>
+      </nav>
+    </details>
+
+  </header>
+  <main id="image">
+    <h2 id="title" lang="en"></h2>
+    <figure>
+      <img id="random-img" src="" alt="" lang="en">
+      <figcaption id="caption" lang="en"></figcaption>
+    </figure>
+    <a id="url" target="_blank" href="">Source de l'image</a>
+  </main>
+
+  <footer>
+    <p>© 2026 | Noor da Silva et Lucy Feneyrol</p>
+  </footer>
+</body>
+
+</html>
