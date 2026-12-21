@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="fr">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,53 +8,90 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
+
 <body>
+  <nav class="skip-links" id="top">
+    <ul>
+      <li>
+        <a href="#main-navigation" class="skip-link">Aller à la navigation principale</a>
+      </li>
+      <li>
+        <a href="#content" class="skip-link">Accéder au contenu</a>
+      </li>
+      <li>
+        <a href="#footer" class="skip-link">Aller au pied de page</a>
+      </li>
+    </ul>
+  </nav>
+
   <header>
     <h1>Weather on Mars</h1>
     <details class="site-navigation">
       <summary class="menu-toggle" aria-label="Menu">
         <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
-          <path d="M3 6h18M3 12h18M3 18h18"
-            fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" />
+          <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" />
         </svg>
       </summary>
       <nav id="main-navigation" aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="weather.html" aria-current="page">Météo</a>
+        <ul>
+          <li>
+            <a href="index.html">Accueil</a>
+          </li>
+          <li>
+            <a href="weather.html" aria-current="page">Météo</a>
+          </li>
+          <li>
+            <a href="image.html">Images</a>
+          </li>
+        </ul>
       </nav>
     </details>
   </header>
 
-  <main id="weather">
-    <section class="today">
-      <h2>Aujourd'hui</h2>
-      <p id="weather-status">Chargement des données météo NASA…</p>
-
-      <article>
-        <h3>Sol <span id="sol">—</span></h3>
-        <div class="temperature-main">
-          <p id="average-temperature">—</p>
-          <p id="temperature-range">—</p>
+  <main id="content">
+    <div id="weather">
+      <section class="today">
+        <h2>Aujourd'hui</h2>
+        <p id="weather-status">Chargement des données météo NASA…</p>
+        <article>
+          <h3>Sol <span id="sol">—</span></h3>
+          <div class="temperature-main">
+            <p id="average-temperature">—</p>
+            <p id="temperature-range">—</p>
+          </div>
+          <div class="weather-measurements">
+            <p>Pression atmosphérique <span id="pressure">—</span></p>
+            <p>Vent <span id="wind">—</span></p>
+          </div>
+        </article>
+      </section>
+      <section class="previous">
+        <h2>Sols précédents</h2>
+        <div id="forecast-grid">
+          <p id="forecast-status">Chargement…</p>
         </div>
-
-        <div class="weather-measurements">
-          <p>Pression atmosphérique <span id="pressure">—</span></p>
-          <p>Vent <span id="wind">—</span></p>
-        </div>
-      </article>
-    </section>
-
-    <section class="previous">
-      <h2>Sols précédents</h2>
-
-      <div id="forecast-grid">
-        <p id="forecast-status">Chargement…</p>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
-  <footer class="weather-footer">
+  <footer id="footer" class="no-margin-footer">
+    <nav class="sitemap">
+      <h2>Plan du site</h2>
+      <ul>
+        <li>
+          <a href="index.html">Accueil</a>
+        </li>
+        <li>
+          <a href="weather.html" aria-current="page">Météo</a>
+        </li>
+        <li>
+          <a href="image.html">Images</a>
+        </li>
+      </ul>
+    </nav>
+    <h2 class="sr-only">Crédits</h2>
     <p>© 2026 | Noor da Silva et Lucy Feneyrol</p>
   </footer>
 </body>
+
 </html>

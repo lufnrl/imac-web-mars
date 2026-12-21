@@ -120,7 +120,6 @@ if (imageSection) {
       const link = document.querySelector("#url");
 
       imageHTML.src = randomImg.links[1].href;
-      imageHTML.alt = randomImg.data[0].title;
       title.innerText = randomImg.data[0].title;
       captionHTML.innerText = plainText;
       link.href = url;

@@ -10,6 +10,20 @@
 </head>
 
 <body>
+  <nav class="skip-links" id="top">
+    <ul>
+      <li>
+        <a href="#main-navigation" class="skip-link">Aller à la navigation principale</a>
+      </li>
+      <li>
+        <a href="#content" class="skip-link">Accéder au contenu</a>
+      </li>
+      <li>
+        <a href="#footer" class="skip-link">Aller au pied de page</a>
+      </li>
+    </ul>
+  </nav>
+
   <header>
     <h1>Weather on Mars</h1>
     <details class="site-navigation">
@@ -19,23 +33,50 @@
         </svg>
       </summary>
       <nav id="main-navigation" aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="weather.html">Météo</a>
-        <a href="image.html" aria-current="page">Images</a>
+        <ul>
+          <li>
+            <a href="index.html">Accueil</a>
+          </li>
+          <li>
+            <a href="weather.html">Météo</a>
+          </li>
+          <li>
+            <a href="image.html" aria-current="page">Images</a>
+          </li>
+        </ul>
       </nav>
     </details>
-
   </header>
-  <main id="image">
-    <h2 id="title" lang="en"></h2>
-    <figure>
-      <img id="random-img" src="" alt="" lang="en">
-      <figcaption id="caption" lang="en"></figcaption>
-    </figure>
-    <a id="url" target="_blank" href="">Source de l'image</a>
+
+  <main id="content">
+    <div id="image">
+      <div class="image-container">
+        <h2 id="title" lang="en"></h2>
+        <figure>
+          <img id="random-img" src="" alt="" lang="en">
+          <figcaption id="caption" lang="en"></figcaption>
+        </figure>
+        <a id="url" target="_blank" href="">Source de l'image</a>
+      </div>
+    </div>
   </main>
 
-  <footer>
+  <footer id="footer" class="no-margin-footer">
+    <nav class="sitemap">
+      <h2>Plan du site</h2>
+      <ul>
+        <li>
+          <a href="index.html">Accueil</a>
+        </li>
+        <li>
+          <a href="weather.html">Météo</a>
+        </li>
+        <li>
+          <a href="image.html" aria-current="page">Images</a>
+        </li>
+      </ul>
+    </nav>
+    <h2 class="sr-only">Crédits</h2>
     <p>© 2026 | Noor da Silva et Lucy Feneyrol</p>
   </footer>
 </body>
