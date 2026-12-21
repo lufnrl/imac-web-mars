@@ -112,8 +112,6 @@ if (imageSection) {
       const url = imgDescription.match(urlRegex);
       const plainText = imgDescription.replace(urlRegex, "").trim();
 
-      console.log(url + " " + plainText);
-
       const title = document.querySelector("#title");
       const imageHTML = document.querySelector("#random-img");
       const captionHTML = document.querySelector("#caption");
