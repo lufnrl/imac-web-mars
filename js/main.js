@@ -44,8 +44,8 @@ if (weatherSection) {
       }
 
       if (weather.AT?.mn != null && weather.AT?.mx != null && document.querySelector("#temperature-range")) {
-        document.querySelector("#temperature-range").innerText =
-          `↓ ${weather.AT.mn.toFixed(1)}°C\n↑ ${weather.AT.mx.toFixed(1)}°C`;
+        document.querySelector("#temperature-range").innerHTML =
+          `<span class="sr-only">Température minimale</span> <span aria-hidden="true">↓</span> ${weather.AT.mn.toFixed(1)}°C\n<span class="sr-only">Température maximale</span> <span aria-hidden="true">↑</span> ${weather.AT.mx.toFixed(1)}°C`;
       }
 
       if (weather.PRE?.av != null && document.querySelector("#pressure")) {
@@ -123,17 +123,6 @@ if (imageSection) {
       title.innerText = randomImg.data[0].title;
       captionHTML.innerText = plainText;
       link.href = url;
-
-      // const gallery = document.querySelector("#gallery");
-      // data.collection.items
-      //   .forEach(picture => {
-      //     const imgUrl = picture.links?.[1]?.href;
-      //     if (!imgUrl) return;
-
-      //     const image = document.createElement("img");
-      //     image.src = imgUrl;
-      //     gallery.append(image);
-      //   })
     })
     .catch(error => console.error("Impossible de charger les images:", error));
 }
